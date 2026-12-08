@@ -1,0 +1,6 @@
+[submodule "lambda-mailer"]
+	path = lambda-mailer
+	url = git@github.com:RisovoePole-cloud/timecapsule-mailer.git
+[submodule "lambda-opener"]
+	path = lambda-opener
+	url = git@github.com:RisovoePole-cloud/timecapsule-opener.git
